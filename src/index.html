@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Word Count</title>
+    <script type="module" src="/main.js" defer></script>
+</head>
+
+<body>
+    <h1>Word Count</h1>
+    <div class="app-container">
+        <div class="checkbox-section">
+            <input type="checkbox" id="lines" name="lines" value="true" checked>
+            <label for="lines">Lines</label><br>
+            <input type="checkbox" id="words" name="words" value="true" checked>
+            <label for="words">Words</label><br>
+            <input type="checkbox" id="bytes" name="bytes" value="true" checked>
+            <label for="bytes">Bytes</label><br>
+            <input type="checkbox" id="chars" name="chars" value="true">
+            <label for="chars">Chars</label><br>
+        </div>
+    </div>
+
+    <div class="tabs">
+        <button class="tab-button active" data-tab="file">File Upload</button>
+        <button class="tab-button" data-tab="text">Text Input</button>
+    </div>
+
+    <div id="file-tab" class="tab-content active">
+        <div class="section">
+            <h2>Select or Drop Files</h2>
+            <input id="file-input" type="file" multiple />
+            <div id="drop-zone">
+                <p>Drop files here or click to browse</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="text-tab" class="tab-content">
+        <div class="section">
+            <h2>Text Input</h2>
+            <textarea id="text-input" placeholder="Type something...(use Enter for new lines)"></textarea>
+            <button id="submit-button">
+                Analyze
+            </button>
+        </div>
+    </div>
+
+    <div id="output"></div>
+
+</body>
+
+</html>

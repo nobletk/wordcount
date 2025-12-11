@@ -1,0 +1,175 @@
+:root {
+  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  color: #0f0f0f;
+  background: linear-gradient(135deg, #f6f6f6 0%, #e9e9e9 100%);  
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  max-width: 900px;  
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);  
+}
+
+.checkbox-section {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section {
+  margin-bottom: 25px;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;  
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);  
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.section:hover {
+  transform: translateY(-2px);  
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+#text-input {
+  padding: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: vertical;
+  background: #fafafa;  
+}
+
+button {
+  padding: 10px 16px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);  /* Gradient button */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;  
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #0056b3 0%, #003d80 100%);
+  transform: scale(1.02);  
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  stroke: white;  
+}
+
+#drop-zone {
+  border: 2px dashed #666;
+  padding: 50px;
+  text-align: center;
+  background: #f0f0f0;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+  border-radius: 12px;
+}
+
+#drop-zone.dragover {
+  background: #e6f7ff;
+  border-color: #198cff;
+  transform: scale(1.02);
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;  
+}
+
+.tab-button {
+  padding: 12px 24px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: 500;
+}
+
+.tab-button.active {
+  background: #007bff;
+  color: white;
+}
+
+.tab-content {
+  display: none;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+.output-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+#output {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  overflow-x: auto;
+  display: none;
+}
+
+#output table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px;  
+  margin-bottom: 20px;
+}
+
+#output th, #output td {
+  padding: 12px;
+  text-align: right;
+  border: none;  
+  background: #f9f9f9;
+}
+
+#output th {
+  background: #e9e9e9;
+  text-align: right;
+  font-weight: 600;
+}
+
+#output tr:nth-child(even) td {
+  background: #f0f0f0; 
+}
